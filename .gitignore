@@ -1,4 +1,30 @@
-﻿venv/
-.github/workflows/venv/
+# Python environments and cache
+venv/
+.venv/
+ENV/
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+secrets/
+private/
+credentials/
+
+# Private keys and cloud credentials
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.azure/
+.gcloud/
+
+# Local tooling and output
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+*.log
